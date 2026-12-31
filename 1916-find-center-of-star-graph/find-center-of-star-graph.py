@@ -1,15 +1,9 @@
 class Solution:
     def findCenter(self, edges: list[list[int]]) -> int:
-        center = edges[0][0]
-        flag = False
-
-        for i in range(1, len(edges)):
-            if edges[i][0] == center or edges[i][1] == center:
-                flag = True
-                break
-
-        if flag == False:
+        if edges[0][0] == edges[1][0] or edges[0][0] == edges[1][1]:
+            center = edges[0][0]
+        else:
             center = edges[0][1]
 
-        return center
+        return center 
             
